@@ -1,7 +1,7 @@
 
 (function () {
     const PAGES = ["home", "massage", "training", "rehabilitation", "about", "contact"];
-    const TELEGRAM_HREF = "https://t.me/Yurbus89";
+    const TELEGRAM_HREF = "https://t.me/yurbuss";
     const WHATSAPP_HREF = "https://wa.me/3809911234578";
 
     const mobileToggle = document.getElementById("mobile-menu-toggle");
@@ -13,7 +13,8 @@
     if (!mobileToggle || !mobileNav) return;
     mobileNav.classList.toggle("is-open", open);
     mobileToggle.setAttribute("aria-expanded", String(open));
-    mobileToggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+    // mobileToggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+    mobileToggle.setAttribute("aria-label", open ? "Закрити меню навігації" : "Відкрити меню навігації");
     }
 
     if (mobileToggle) {
@@ -93,13 +94,13 @@
     const message = (messageInput ? messageInput.value : "").trim();
 
     if (!name) {
-        errorEl.textContent = "Please enter your name before sending.";
+        errorEl.textContent = "Будь ласка, введіть своє ім’я перед відправленням.";
         errorEl.classList.add("is-visible");
         statusEl.classList.remove("is-visible");
         return;
     }
     if (!message) {
-        errorEl.textContent = "Please briefly describe your goal or question.";
+        errorEl.textContent = "Будь ласка, коротко опишіть свою мету або питання.";
         errorEl.classList.add("is-visible");
         statusEl.classList.remove("is-visible");
         return;
