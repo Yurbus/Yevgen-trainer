@@ -418,6 +418,17 @@ main { flex: 1; }
     align-items: center;
     gap: 1rem;
 }
+@media (min-width: 640px) {
+    .hero-actions a{
+        max-width: max-content;
+    }
+}
+@media (min-width: 340px) {
+    .hero-actions a{
+        width: 100%;
+    }
+}
+
 .hero-stats {
     margin-top: 2.5rem;
     display: grid;
@@ -1222,8 +1233,15 @@ main { flex: 1; }
 }
 @media (min-width: 640px) {
     .footer-bottom-inner {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
     }
 }
+
+@media (min-width: 340px) {
+    .hero-actions a{
+        width: 100%;
+    }
+}
+

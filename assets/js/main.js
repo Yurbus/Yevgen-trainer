@@ -13,7 +13,6 @@
     if (!mobileToggle || !mobileNav) return;
     mobileNav.classList.toggle("is-open", open);
     mobileToggle.setAttribute("aria-expanded", String(open));
-    // mobileToggle.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
     mobileToggle.setAttribute("aria-label", open ? "Закрити меню навігації" : "Відкрити меню навігації");
     }
 
