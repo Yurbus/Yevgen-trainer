@@ -285,6 +285,7 @@ main { flex: 1; }
     display: inline-flex;
     height: 2.5rem;
     width: 2.5rem;
+    padding-top: 6px;
     align-items: center;
     justify-content: center;
     border-radius: var(--radius-sm);
@@ -306,6 +307,7 @@ main { flex: 1; }
     background-color: var(--surface-elevated);
     padding: 1.25rem;
 }
+
 .mobile-nav.is-open { display: block; }
 @media (min-width: 1024px) {
     .mobile-nav.is-open { display: none; }
